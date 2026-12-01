@@ -336,7 +336,7 @@ h1 {
 #octo-canvas {
   display: block;
   width: 100%;
-  height: clamp(18rem, 36vw, 30rem);
+  height: clamp(20rem, 42vw, 35rem);
   --octo: #2b2b29;
   --octo-ripple: #b9b8b1;
 }
