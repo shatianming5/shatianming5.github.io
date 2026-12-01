@@ -139,7 +139,8 @@ copyButton?.addEventListener("click", async () => {
         const pick = Math.imul(c + 1, 73856093) ^ Math.imul(r + 1, 19349663);
         const n = (pick >>> 8) % 97;
         let glyph = ".";
-        if (value > 0.62) glyph = n % 9 === 0 ? "#" : n % 7 === 0 ? "*" : LETTERS[n % LETTERS.length];
+        // Letters use other bits of the hash than n, or F and I would never be picked.
+        if (value > 0.62) glyph = n % 9 === 0 ? "#" : n % 7 === 0 ? "*" : LETTERS[(pick >>> 16) % LETTERS.length];
         else if (value > 0.4) glyph = EDGE[n % 3];
         else if (value > 0.24) glyph = ":";
         ctx.fillText(glyph, c * cellW, r * cellH);
