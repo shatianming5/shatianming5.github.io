@@ -17,7 +17,7 @@ redirect_from:
 </div>
 
 <p class="about-text">
-I build <strong>post-training recipes, GPU-native agent runtimes, and verifiable RL environments</strong> for long-horizon reasoning and deep search. Currently, I lead <a href="https://shatianming5.github.io/octopus/"><strong>Octopus</strong></a> (<a href="octopus/assets/Octopus.pdf"><em>Tech Report</em></a> &middot; <a href="https://github.com/shatianming5/octopus"><em>Code</em></a>), a co-designed SGLang serving runtime and multi-agent tree RL framework (<code>DAG-GRPO</code>) that coordinates parallel sub-agents over shared GPU radix KV caches—lifting a <strong>4B</strong> sparse-BM25 model to <strong>49.6%</strong> on BrowseComp-Plus (<strong>+17.5 pts</strong> over flat 143K GRPO), matching OpenAI o3 and outperforming dense-retrieval agents up to <strong>250&times;</strong> larger.
+I build <strong>post-training recipes, GPU-native agent runtimes, and verifiable RL environments</strong> for long-horizon reasoning and deep search. Currently, I lead <a href="https://shatianming5.github.io/octopus/"><strong>Octopus</strong></a> (<a href="octopus/assets/Octopus.pdf"><em>Tech Report</em></a> &middot; <a href="https://github.com/shatianming5/octopus"><em>Code</em></a>), a co-designed SGLang serving runtime and multi-agent tree RL framework (<code>DAG-GRPO</code>) that coordinates parallel sub-agents over shared GPU radix KV caches—lifting a <strong>4B</strong> sparse-BM25 model to <strong>48.3%</strong> on BrowseComp-Plus (<strong>+22.0 pts</strong> over the untrained model with the same operations), matching OpenAI o3, and a <strong>27B</strong> model to <strong>64.9%</strong> with no training.
 </p>
 
 <p class="about-text">
@@ -54,14 +54,14 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
 
 <div class="card">
   <div class="card-header">
-    <div class="card-title"><a href="https://shatianming5.github.io/octopus/">Octopus</a> <span class="venue">Latent-KV Multi-Agent RL · Serving Runtime · GPU Systems</span></div>
+    <div class="card-title"><a href="https://shatianming5.github.io/octopus/">Octopus</a> <span class="venue">Shared-KV Multi-Agent RL · Serving Runtime · GPU Systems</span></div>
     <div class="card-date">Stony Brook, NY &nbsp;·&nbsp; Sep 2026 – Present</div>
   </div>
   <div class="card-subtitle"><i class="fas fa-user-tie"></i> Project Lead &amp; First Author &nbsp;·&nbsp; w/ Collaborators at UW–Madison &amp; UMN</div>
   <ul class="card-bullets">
-    <li><strong>Multi-agent tree RL (<code>DAG-GRPO</code>):</strong> Trained <strong>Qwen3.5-4B</strong> with binary outcome RL to <strong>49.6%</strong> on BrowseComp-Plus (<strong>+17.5 pts</strong> over 143K single-agent GRPO) and <strong>51.2%</strong> on OpenResearcher, matching <strong>OpenAI o3</strong> and beating <strong>250&times; larger</strong> models while scaling token throughput <strong>8.1&times;</strong> at <strong>32&times; lower KL</strong>.</li>
+    <li><strong>Multi-agent tree RL (<code>DAG-GRPO</code>):</strong> Trained <strong>Qwen3.5-4B</strong> with binary outcome RL to <strong>48.3%</strong> on BrowseComp-Plus (<strong>+22.0 pts</strong> over the untrained model with the same operations, matching <strong>OpenAI o3</strong>) and took <strong>Qwen3.6-27B</strong> to <strong>64.9%</strong> with no training (<strong>+28.2 pts</strong> over one 32K thread). One pass trains <strong>8.1&times;</strong> more generated tokens per step and has <strong>32&times;</strong> lower rollout&ndash;training KL than a pass that drops the mounted memory.</li>
     <li><strong>Zero-copy cross-agent KV sharing:</strong> Mounted sibling KV caches into full-attention layers with monotonic RoPE offsets while skipping recurrent states, retaining <strong>92.2%</strong> of full-text answer quality at <strong>0</strong> extra KV memory and cutting off-task hijacking by <strong>21&times;</strong> (<strong>57.9% &rarr; 2.7%</strong>).</li>
-    <li><strong>GPU-resident DAG runtime:</strong> Led an SGLang runtime over radix KV cursors (<code>fork</code>, <code>rewind</code>, <code>read_thread</code>, <code>wait</code>, <code>done</code>) with isolated 32K branch budgets and recurrent checkpoints, achieving <strong>89.6%</strong> GPU KV hit rate across 447,993 H200 batches, <strong>98.3%</strong> less wire traffic, and <strong>249&times;</strong> faster 128K prompt assembly.</li>
+    <li><strong>GPU-resident DAG runtime:</strong> Led an SGLang runtime over radix KV cursors (<code>fork</code>, <code>rewind</code>, <code>read_thread</code>, <code>done</code>) with isolated 32K branch budgets and recurrent checkpoints. A fork, a rewind and a read only change which GPU KV pages a branch points to, without writing any, and each turn sends a cursor and its new messages instead of the whole prompt.</li>
   </ul>
   <div class="card-tags">
     <a class="venue oral" href="https://shatianming5.github.io/octopus/">Project Page</a>
@@ -196,7 +196,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
 
 <ul class="pub-list" id="pubList">
   <li>
-    <div class="pub-title">Octopus: One Brain, Many Branches for Latent-KV Multi-Agent Reinforcement Learning</div>
+    <div class="pub-title">Octopus: One Brain, Many Branches—Learning Multi-Agent Collaboration through Shared KV Memory</div>
     <div class="pub-authors"><strong>Sha, T.</strong>, Li, J., Zhao, S.</div>
     <div class="pub-tags"><span class="venue preprint">Tech Report 2026</span> <a class="venue oral" href="https://shatianming5.github.io/octopus/">Project Page</a> <a class="venue" href="octopus/assets/Octopus.pdf">PDF</a> <a class="venue" href="https://github.com/shatianming5/octopus">Code</a> <a class="venue" href="https://huggingface.co/datasets/Tommysha/octopus-train">&#129303; Data</a></div>
   </li>
