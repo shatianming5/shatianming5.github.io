@@ -108,7 +108,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   </div>
   <div class="card-subtitle"><i class="fas fa-user-tie"></i> Research Assistant &nbsp;·&nbsp; Advisor: <a href="https://yushundong.github.io/">Dr. Yushun Dong</a></div>
   <ul class="card-bullets">
-    <li><strong>Retrieval-augmented agent skills (SkillCenter):</strong> Built <a href="https://github.com/LabRAI/SkillCenter">SkillCenter</a> (<strong>100+ stars</strong>), a library of <strong>216,938</strong> structured skills across <strong>24 domain bundles</strong> (<strong>114,565</strong> of them source-grounded) shipped as offline SQLite bundles so tool-using agents retrieve verified workflows instead of hallucinating steps.</li>
+    <li><strong>Retrieval-augmented agent skills (SkillCenter):</strong> Built <a href="https://github.com/LabRAI/SkillCenter">SkillCenter</a> (<strong>100+ stars</strong>), a library of <strong>216,938</strong> structured skills across <strong>24 domain bundles</strong> (<strong>114,565</strong> of them source-grounded) shipped as offline SQLite bundles so tool-using agents can look up documented workflows offline instead of hallucinating steps.</li>
     <li><strong>Autonomous ML experimentation (PaperFarm):</strong> Created <a href="https://github.com/shatianming5/PaperFarm">PaperFarm</a> (<strong>350+ stars</strong>, PyPI), an unattended multi-agent research engine orchestrating literature discovery, hypothesis planning, critique, and parallel multi-GPU execution across isolated Git worktrees with auto-rollback.</li>
   </ul>
 </div>
