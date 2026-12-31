@@ -228,7 +228,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   <li>
     <div class="pub-title">FAST-CAD: Fairness-Aware Self-Supervised Framework for Automated Non-Contact Stroke Diagnosis</div>
     <div class="pub-authors"><strong>Sha, T.</strong>, Cheng, Z., Zhai, H., Ding, X., Chen, Z., Wang, K.</div>
-    <div class="pub-tags"><span class="venue oral">AAAI 2026 Oral</span> <a class="venue oral" href="https://shatianming5.github.io/fast-cad/">Project Page</a></div>
+    <div class="pub-tags"><span class="venue oral">AAAI 2026 Oral</span> <a class="venue oral" href="https://shatianming5.github.io/Fast-CAD/">Project Page</a></div>
   </li>
   <li>
     <div class="pub-title">ATOM: A Framework of Detecting Query-Based Model Extraction Attacks for Graph Neural Networks</div>
