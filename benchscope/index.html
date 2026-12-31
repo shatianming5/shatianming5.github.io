@@ -186,6 +186,7 @@
           alt="(a) Correlation matrix of the six Open LLM Leaderboard v2 scores, with BBH and MMLU-Pro at 0.96. (b) Scatter of MATH against MuSR in a curated 188-model subset, negatively correlated.">
         <figcaption>Figure 1: Redundancy structure in the Open LLM Leaderboard v2. (a) The pairwise correlation matrix (full 4,576-model population) shows that the six-score suite behaves like roughly two effective measurement axes (ED = 1.7): BBH and MMLU-Pro are near-duplicates (&rho; = 0.96) while other pairs are only weakly correlated (e.g., IFEval&ndash;MuSR: &rho; = 0.32). (b) A subset-specific pattern (n = 188 only): within a curated subset, MATH and MuSR are negatively correlated (&rho; = &minus;0.64); in the full population, the correlation is positive (&rho; = 0.50; see Figure 5 in the paper).</figcaption>
       </figure>
+      <p class="note">The plot in (b) prints this correlation as &minus;0.63; the paper's text gives &minus;0.64.</p>
 
       <h2 id="results">Results</h2>
       <p>From the paper:</p>
@@ -199,9 +200,10 @@
 
       <figure>
         <img src="assets/fig4_ed_landscape.png" width="2000" height="760"
-          alt="(a) Bar chart of Effective Dimensionality across 22 benchmarks, sorted from the BigCodeBench variants down to GAIA, colored by domain. (b) Granularity artifact: ED of BFCL and the Open LLM Leaderboard at per-benchmark, per-category, per-subtask and per-instance granularity.">
+          alt="(a) Bar chart titled ED Across 22 Benchmarks, with 21 bars sorted from BigCodeBench-instruct (33.0) down to GAIA (1.2), colored by domain. (b) Granularity artifact: ED of BFCL and the Open LLM Leaderboard at per-benchmark, per-category, per-subtask and per-instance granularity.">
         <figcaption>Figure 4: ED across 22 benchmarks, sorted by descending ED. BigCodeBench (ED = 29) spans more than 20&times; the raw dimensionality of GAIA and EvalPlus (ED = 1.2). The variation is not explained by benchmark size alone; task-set design and matrix shape both contribute (Section 5.2 of the paper).</figcaption>
       </figure>
+      <p class="note">Reading the figure: ED = 29 is BigCodeBench-complete (28.9); the instruct variant is higher, at 33.0. EvalPlus (1.2) is listed in Table 2 of the paper but not drawn here.</p>
 
       <h2 id="citation">Citation</h2>
       <pre><code>@misc{sha2026benchscope,
