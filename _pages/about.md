@@ -226,9 +226,9 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
     <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2607.07676">arXiv:2607.07676</a> <a class="venue" href="https://github.com/LabRAI/SkillCenter">Code</a></div>
   </li>
   <li>
-    <div class="pub-title">FAST-CAD: Fairness-Aware Self-Supervised Framework for Automated Non-Contact Stroke Diagnosis</div>
-    <div class="pub-authors"><strong>Sha, T.</strong>, Cheng, Z., Zhai, H., Ding, X., Chen, Z., Wang, K.</div>
-    <div class="pub-tags"><span class="venue oral">AAAI 2026 Oral</span></div>
+    <div class="pub-title">FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis</div>
+    <div class="pub-authors"><strong>Sha, T.</strong>, Cheng, Z., Zhai, H., Ding, X., Li, J., Tang, H., Sun, Z., Tang, Y., Yi, Y., Gao, Y., Li, A.</div>
+    <div class="pub-tags"><span class="venue oral">AAAI 2026 Oral</span> <a class="venue preprint" href="https://arxiv.org/abs/2511.08887">arXiv:2511.08887</a> <a class="venue oral" href="https://shatianming5.github.io/Fast-CAD/">Project Page</a></div>
   </li>
   <li>
     <div class="pub-title">ATOM: A Framework of Detecting Query-Based Model Extraction Attacks for Graph Neural Networks</div>

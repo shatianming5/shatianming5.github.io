@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis</title>
+    <meta
+      name="description"
+      content="FAST-CAD combines domain-adversarial training (DAT) with group distributionally robust optimization (Group-DRO) for fair and accurate non-contact stroke diagnosis across 12 demographic subgroups defined by age, gender, and posture. On 2,430 simulated subjects it reaches 92.5% AUC, and its worst subgroup reaches 90.8% AUC."
+    >
+    <meta
+      name="keywords"
+      content="FAST-CAD, stroke diagnosis, non-contact stroke diagnosis, fairness, medical AI, domain-adversarial training, DAT, Group-DRO, distributionally robust optimization, self-supervised learning, multimodal, AAAI 2026, Tommy Sha, Tianming Sha"
+    >
+    <meta name="theme-color" content="#fbfbf9">
+    <link rel="canonical" href="https://shatianming5.github.io/Fast-CAD/">
+    <link rel="icon" href="/favicon.ico">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tianming Sha">
+    <meta property="og:title" content="FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis">
+    <meta
+      property="og:description"
+      content="Domain-adversarial training plus Group-DRO for fair non-contact stroke diagnosis across 12 demographic subgroups: 92.5% AUC on 2,430 simulated subjects, worst subgroup 90.8% AUC."
+    >
+    <meta property="og:url" content="https://shatianming5.github.io/Fast-CAD/">
+    <meta property="og:image" content="https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture_cropped.png">
+    <meta property="og:image:width" content="1762">
+    <meta property="og:image:height" content="762">
+    <meta property="og:image:alt" content="The FAST-CAD architecture: contrastive pre-training of video and audio encoders, a repeater, and a fusion stage with a demographic discriminator and a classifier.">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@shatianmin20008">
+    <meta name="twitter:creator" content="@shatianmin20008">
+    <meta name="twitter:title" content="FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis">
+    <meta
+      name="twitter:description"
+      content="Domain-adversarial training plus Group-DRO for fair non-contact stroke diagnosis across 12 demographic subgroups: 92.5% AUC on 2,430 simulated subjects, worst subgroup 90.8% AUC."
+    >
+    <meta name="twitter:image" content="https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture_cropped.png">
+
+    <!-- Google Scholar / Highwire Press Metadata -->
+    <meta name="citation_title" content="FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis">
+    <meta name="citation_author" content="Sha, Tommy">
+    <meta name="citation_author" content="Cheng, Zhan">
+    <meta name="citation_author" content="Zhai, Haotian">
+    <meta name="citation_author" content="Ding, Xuwei">
+    <meta name="citation_author" content="Li, Junnan">
+    <meta name="citation_author" content="Tang, Haixiang">
+    <meta name="citation_author" content="Sun, Zaoting">
+    <meta name="citation_author" content="Tang, Yanchuan">
+    <meta name="citation_author" content="Yi, Yongzhe (Kindred)">
+    <meta name="citation_author" content="Gao, Yuan">
+    <meta name="citation_author" content="Li, Anhao">
+    <meta name="citation_publication_date" content="2025/11/12">
+    <meta name="citation_online_date" content="2026/04/05">
+    <meta name="citation_arxiv_id" content="2511.08887">
+    <meta name="citation_abstract_html_url" content="https://shatianming5.github.io/Fast-CAD/">
+    <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2511.08887">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "name": "FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis",
+        "headline": "FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis",
+        "description": "FAST-CAD combines domain-adversarial training (DAT) with group distributionally robust optimization (Group-DRO) for fair and accurate non-contact stroke diagnosis across 12 demographic subgroups defined by age, gender, and posture. On 2,430 simulated subjects it reaches 92.5% AUC, and its worst subgroup reaches 90.8% AUC.",
+        "datePublished": "2025-11-12",
+        "url": "https://shatianming5.github.io/Fast-CAD/",
+        "mainEntityOfPage": "https://shatianming5.github.io/Fast-CAD/",
+        "sameAs": "https://arxiv.org/abs/2511.08887",
+        "isAccessibleForFree": true,
+        "image": "https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture_cropped.png",
+        "author": [
+          {
+            "@type": "Person",
+            "name": "Tommy Sha",
+            "alternateName": "Tianming Sha",
+            "url": "https://shatianming5.github.io/",
+            "sameAs": [
+              "https://github.com/shatianming5",
+              "https://scholar.google.com/citations?user=FQNrxf0AAAAJ",
+              "https://huggingface.co/Tommysha",
+              "https://x.com/shatianmin20008"
+            ]
+          },
+          { "@type": "Person", "name": "Zhan Cheng" },
+          { "@type": "Person", "name": "Haotian Zhai" },
+          { "@type": "Person", "name": "Xuwei Ding" },
+          { "@type": "Person", "name": "Junnan Li" },
+          { "@type": "Person", "name": "Haixiang Tang" },
+          { "@type": "Person", "name": "Zaoting Sun" },
+          { "@type": "Person", "name": "Yanchuan Tang" },
+          { "@type": "Person", "name": "Yongzhe (Kindred) Yi" },
+          { "@type": "Person", "name": "Yuan Gao" },
+          { "@type": "Person", "name": "Anhao Li" }
+        ],
+        "keywords": [
+          "FAST-CAD",
+          "stroke diagnosis",
+          "non-contact stroke diagnosis",
+          "fairness",
+          "domain-adversarial training",
+          "Group-DRO",
+          "self-supervised learning",
+          "multimodal",
+          "medical AI"
+        ],
+        "encoding": {
+          "@type": "MediaObject",
+          "contentUrl": "https://arxiv.org/pdf/2511.08887",
+          "encodingFormat": "application/pdf",
+          "name": "FAST-CAD (PDF on arXiv)"
+        }
+      }
+    </script>
+
+    <style>
+      :root { --paper: #fbfbf9; --paper-deep: #f1f0ec; --ink: #141414; --ink-soft: #62625d; --line: #e3e2dc; --signal: #b53f2a; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      main { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+      a { color: var(--signal); }
+      .home { font-size: 0.9rem; color: var(--ink-soft); }
+      h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.2; margin: 1.2rem 0 0.8rem; letter-spacing: -0.01em; }
+      h2 { font-size: 1.35rem; margin: 2.6rem 0 0.8rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+      .venue { display: inline-block; font-size: 0.85rem; font-weight: 600; color: var(--signal); border: 1px solid var(--signal); border-radius: 999px; padding: 0.1rem 0.7rem; }
+      .authors { margin: 0.9rem 0 0.2rem; }
+      .note { color: var(--ink-soft); font-size: 0.92rem; margin: 0; }
+      .links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.4rem 0 0; }
+      .links a { text-decoration: none; color: var(--paper); background: var(--ink); border-radius: 6px; padding: 0.45rem 1rem; font-weight: 600; font-size: 0.95rem; }
+      .links a:hover, .links a:focus-visible { background: var(--signal); }
+      figure { margin: 1.6rem 0; }
+      figure img { width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+      figcaption { color: var(--ink-soft); font-size: 0.9rem; margin-top: 0.5rem; }
+      table { border-collapse: collapse; width: 100%; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+      th, td { padding: 0.4rem 0.6rem; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+      th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { text-align: left; }
+      thead th { border-bottom: 2px solid var(--ink); }
+      tr.ours td { font-weight: 700; background: var(--paper-deep); }
+      .scroll { overflow-x: auto; }
+      pre { background: var(--paper-deep); border: 1px solid var(--line); border-radius: 6px; padding: 1rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; }
+      footer { color: var(--ink-soft); font-size: 0.85rem; margin-top: 3rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="home" href="/">&larr; Tianming (Tommy) Sha</a>
+
+      <h1>FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis</h1>
+      <span class="venue">AAAI 2026 (Oral)</span>
+
+      <p class="authors">
+        <strong>Tommy Sha</strong>, Zhan Cheng<sup>&dagger;</sup>, Haotian Zhai<sup>&dagger;</sup>,
+        Xuwei Ding<sup>&dagger;</sup>, Junnan Li<sup>&dagger;</sup>, Haixiang Tang<sup>&dagger;</sup>,
+        Zaoting Sun<sup>&dagger;</sup>, Yanchuan Tang<sup>&dagger;</sup>, Yongzhe (Kindred) Yi<sup>&dagger;</sup>,
+        Yuan Gao<sup>&dagger;</sup>, Anhao Li<sup>&dagger;</sup>
+      </p>
+      <p class="note"><sup>&dagger;</sup> Co-second authors.</p>
+      <p class="note">This page follows the revised arXiv v4 (2,430 simulated subjects, 92.5% AUC). The version announced as accepted for oral presentation at AAAI 2026 is arXiv v2 (243 subjects, 91.2% AUC), which has a different author list.</p>
+
+      <nav class="links" aria-label="Paper links">
+        <a href="https://arxiv.org/abs/2511.08887">arXiv:2511.08887</a>
+        <a href="https://arxiv.org/pdf/2511.08887">PDF</a>
+        <a href="#citation">BibTeX</a>
+      </nav>
+
+      <h2 id="abstract">Abstract</h2>
+      <p>
+        Stroke is an acute cerebrovascular disease, and timely diagnosis significantly improves patient survival.
+        However, existing automated diagnosis methods suffer from fairness issues across demographic groups,
+        potentially exacerbating healthcare disparities. In this work, we address this critical challenge by proposing
+        FAST-CAD, a theoretically grounded framework that integrates Domain-Adversarial Training (DAT) with Group
+        Distributionally Robust Optimization (Group-DRO) for fair and accurate non-contact stroke diagnosis. Our
+        approach is built upon rigorous theoretical foundations from domain adaptation theory and minimax fairness,
+        providing convergence guarantees and fairness bounds. We establish a comprehensive multimodal dataset generated
+        via Unreal Engine 5 (UE5) photorealistic simulation, encompassing 2,430 subjects across 12 demographic subgroups
+        defined by age, gender, and posture combinations. Blinded clinical evaluation by board-certified neurologists
+        confirms that only 4.7% of synthetic samples were identified as non-real. FAST-CAD employs self-supervised
+        encoders with adversarial domain discrimination to learn demographic-invariant representations, while Group-DRO
+        ensures robust performance across all subgroups by optimizing worst-group risk. Extensive experiments
+        demonstrate that our method achieves superior diagnostic performance (92.5% AUC) while maintaining fairness
+        across all demographic groups, with theoretical validation confirming the effectiveness of our unified
+        DAT+Group-DRO framework. Our work provides both practical advances and theoretical insights for fair medical AI
+        systems.
+      </p>
+
+      <figure>
+        <img src="assets/fig1_contact_vs_noncontact.png" width="1200" height="975"
+          alt="Contact assessment with brain imaging is time-consuming and costly; the FAST scale checklist has insufficient accuracy; AI multimodal diagnosis from face video, tongue protrusion video, arm extension and patient audio is accurate and timely.">
+        <figcaption>Figure 1: Stroke assessment evolution&mdash;from slow, contact-dependent imaging and low-accuracy FAST checks to our novel non-contact method.</figcaption>
+      </figure>
+
+      <h2 id="method">Method</h2>
+      <figure>
+        <img src="assets/fig3_architecture_cropped.png" width="1762" height="762"
+          alt="FAST-CAD architecture in three parts: (a) contrastive pre-training of a SeCo video encoder and a HuBERT audio encoder, (b) a repeater with video and audio projections and positional embeddings, (c) fusion with self-attention and cross-attention, followed by a discriminator trained with an adversarial loss and a classifier trained with a classification loss.">
+        <figcaption>Figure 3: FAST-CAD architecture implementing the unified DAT+Group-DRO objective. Frozen components (snowflake) leverage pretrained knowledge, while trainable components (spark) learn task-specific and fairness-aware representations. The gradient flow shows how adversarial training (red paths) enforces demographic invariance throughout the network. (Cropped here: the example input images on the left of the original are left out.)</figcaption>
+      </figure>
+
+      <h2 id="results">Results</h2>
+      <p>From the paper, on its dataset of 2,430 simulated subjects:</p>
+      <ul>
+        <li>FAST-CAD reaches AUC 92.5%, accuracy 88.6% and F1 91.9% on average. The most challenging subgroup (Age &gt; 60, Female, Sleeping) reaches AUC 90.8%, only 1.7% below the overall mean.</li>
+        <li>Against two fairness baselines, FAST-CAD has the highest worst-subgroup AUC (90.8%, against 83.0% and 76.4%), the smallest gap between best and worst subgroups (&Delta;<sub>max&minus;min</sub> 3.1%, against 5.6% and 8.3%) and the lowest Gini coefficient (0.010).</li>
+        <li>In a blinded clinical evaluation by three board-certified neurologists, only 4.7% of the synthetic samples (generated with Unreal Engine 5) were identified as non-real.</li>
+      </ul>
+
+      <div class="scroll">
+        <table>
+          <caption class="note" style="caption-side: top; text-align: left; padding-bottom: 0.5rem;">Table: Comparison with representative methods (mean &plusmn; std over 5 runs).</caption>
+          <thead>
+            <tr><th>Method</th><th>Input</th><th>AUC</th><th>Acc</th><th>F1</th><th>Sens</th><th>Spec</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>I3D</td><td>RGB</td><td>69.3&plusmn;9.4</td><td>72.1&plusmn;10.3</td><td>76.5&plusmn;9.4</td><td>66.4&plusmn;8.1</td><td>74.3&plusmn;7.6</td></tr>
+            <tr><td>TimeSformer</td><td>RGB</td><td>75.6&plusmn;7.0</td><td>81.2&plusmn;6.0</td><td>86.1&plusmn;6.0</td><td>73.5&plusmn;6.2</td><td>79.4&plusmn;5.5</td></tr>
+            <tr><td>DeepStroke</td><td>Multi</td><td>85.3&plusmn;5.3</td><td>77.4&plusmn;5.6</td><td>83.5&plusmn;4.5</td><td>83.2&plusmn;4.2</td><td>86.0&plusmn;3.6</td></tr>
+            <tr><td>VideoMAE</td><td>RGB</td><td>82.3&plusmn;3.0</td><td>79.5&plusmn;5.3</td><td>83.9&plusmn;4.5</td><td>79.6&plusmn;3.9</td><td>83.4&plusmn;3.7</td></tr>
+            <tr><td>M3Stroke</td><td>Multi</td><td>87.1&plusmn;4.1</td><td>80.5&plusmn;3.7</td><td>85.4&plusmn;4.0</td><td>85.2&plusmn;3.4</td><td>88.0&plusmn;3.0</td></tr>
+            <tr><td>wav2vec 2.0</td><td>Audio</td><td>64.3&plusmn;3.5</td><td>72.4&plusmn;4.5</td><td>74.6&plusmn;6.5</td><td>61.0&plusmn;5.0</td><td>76.1&plusmn;4.7</td></tr>
+            <tr><td>WavLM</td><td>Audio</td><td>69.6&plusmn;3.6</td><td>73.9&plusmn;4.1</td><td>76.2&plusmn;5.0</td><td>67.4&plusmn;3.9</td><td>77.5&plusmn;3.5</td></tr>
+            <tr><td>Cross-Attention</td><td>Multi</td><td>89.8&plusmn;2.0</td><td>84.3&plusmn;4.5</td><td>88.4&plusmn;3.2</td><td>87.6&plusmn;2.6</td><td>90.2&plusmn;1.9</td></tr>
+            <tr class="ours"><td>FAST-CAD (Ours)</td><td>Multi</td><td>92.5&plusmn;1.3</td><td>88.6&plusmn;2.8</td><td>91.9&plusmn;2.1</td><td>90.4&plusmn;1.8</td><td>93.1&plusmn;1.6</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="citation">Citation</h2>
+      <pre><code>@misc{sha2026fastcad,
+  title         = {{FAST-CAD}: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis},
+  author        = {Sha, Tommy and Cheng, Zhan and Zhai, Haotian and Ding, Xuwei and Li, Junnan and Tang, Haixiang and Sun, Zaoting and Tang, Yanchuan and Yi, Yongzhe (Kindred) and Gao, Yuan and Li, Anhao},
+  year          = {2026},
+  eprint        = {2511.08887},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2511.08887}
+}</code></pre>
+
+      <footer>Figures, numbers and text on this page are taken from the paper (arXiv:2511.08887v4).</footer>
+    </main>
+  </body>
+</html>
