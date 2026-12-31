@@ -25,7 +25,7 @@ Previously, as a Research Intern at <a href="https://xyz-lab.ai/">XYZ AI Lab</a>
 </p>
 
 <p class="about-text">
-I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony Brook University</strong> (expected May 2027), having transferred from <strong>Sun Yat-sen University</strong> where I worked at HCP Lab with <a href="https://kezewang.com/">Dr. Keze Wang</a> (<a href="https://shatianming5.github.io/thinkprior/">ThinkPrior</a>; <em>AAAI 2026 Oral</em> <strong>FAST-CAD</strong>) and collaborated remotely with <a href="https://yushundong.github.io/">Dr. Yushun Dong</a> at FSU RAI Lab (<a href="https://github.com/LabRAI/LangSkills">LangSkills</a>; <a href="https://github.com/shatianming5/PaperFarm">PaperFarm</a>).
+I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony Brook University</strong> (expected May 2027), having transferred from <strong>Sun Yat-sen University</strong> where I worked at HCP Lab with <a href="https://kezewang.com/">Dr. Keze Wang</a> (<a href="https://shatianming5.github.io/thinkprior/">ThinkPrior</a>; <em>AAAI 2026 Oral</em> <strong>FAST-CAD</strong>) and collaborated remotely with <a href="https://yushundong.github.io/">Dr. Yushun Dong</a> at FSU RAI Lab (<a href="https://github.com/LabRAI/SkillCenter">SkillCenter</a>; <a href="https://github.com/shatianming5/PaperFarm">PaperFarm</a>).
 </p>
 
 <span class='anchor' id='education'></span>
@@ -108,7 +108,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   </div>
   <div class="card-subtitle"><i class="fas fa-user-tie"></i> Research Assistant &nbsp;·&nbsp; Advisor: <a href="https://yushundong.github.io/">Dr. Yushun Dong</a></div>
   <ul class="card-bullets">
-    <li><strong>Retrieval-augmented agent skills (SkillCenter):</strong> Built <a href="https://github.com/LabRAI/LangSkills">LangSkills</a> (<strong>110+ stars</strong>), indexing <strong>119,608</strong> source-grounded procedural skills across <strong>21 domains</strong> into offline SQLite bundles so tool-using agents retrieve verified workflows instead of hallucinating steps.</li>
+    <li><strong>Retrieval-augmented agent skills (SkillCenter):</strong> Built <a href="https://github.com/LabRAI/SkillCenter">SkillCenter</a> (<strong>100+ stars</strong>), a library of <strong>216,938</strong> structured skills across <strong>24 domain bundles</strong> (<strong>114,565</strong> of them source-grounded) shipped as offline SQLite bundles so tool-using agents can look up documented workflows offline instead of hallucinating steps.</li>
     <li><strong>Autonomous ML experimentation (PaperFarm):</strong> Created <a href="https://github.com/shatianming5/PaperFarm">PaperFarm</a> (<strong>350+ stars</strong>, PyPI), an unattended multi-agent research engine orchestrating literature discovery, hypothesis planning, critique, and parallel multi-GPU execution across isolated Git worktrees with auto-rollback.</li>
   </ul>
 </div>
@@ -121,7 +121,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   <div class="card-subtitle"><i class="fas fa-user-tie"></i> Research Assistant &nbsp;·&nbsp; Advisor: <a href="https://kezewang.com/">Dr. Keze Wang</a></div>
   <ul class="card-bullets">
     <li><strong>Difficulty-aware RLVR sampling (ThinkPrior):</strong> Designed zero-rollout difficulty priors for cold-start prompt selection in GRPO/RLVR, reducing uninformative rollout groups by <strong>55%</strong> (10.6% vs. 23.8%) and cutting generated rollouts by <strong>10.6%</strong> with DAPO on Qwen2.5-Math-7B.</li>
-    <li><strong>Fairness-aware clinical AI (FAST-CAD):</strong> Led a self-supervised stroke diagnosis framework across 2,430 patients (<strong>92.5% AUC</strong>, <strong>&minus;63%</strong> demographic fairness gap; <em>AAAI 2026 Oral</em>), featured by <a href="https://www.mittrchina.com/news/detail/15485">MIT Technology Review China</a>.</li>
+    <li><strong>Fairness-aware clinical AI (FAST-CAD):</strong> Led a self-supervised stroke diagnosis framework across 2,430 simulated subjects (<strong>92.5% AUC</strong>, <strong>&minus;63%</strong> demographic fairness gap; <em>AAAI 2026 Oral</em>), featured by <a href="https://www.mittrchina.com/news/detail/15485">MIT Technology Review China</a>.</li>
   </ul>
 </div>
 
@@ -158,13 +158,13 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
 
   <div class="card">
     <div>
-      <div class="card-title"><a href="https://github.com/LabRAI/LangSkills">LangSkills (SkillCenter)</a> <img src="https://img.shields.io/github/stars/LabRAI/LangSkills?style=social" alt="GitHub stars" class="stars-badge"/></div>
+      <div class="card-title"><a href="https://github.com/LabRAI/SkillCenter">SkillCenter</a> <img src="https://img.shields.io/github/stars/LabRAI/SkillCenter?style=social" alt="GitHub stars" class="stars-badge"/></div>
       <p class="card-desc">
-        <strong>119,608</strong> source-grounded procedural skills across 21 scientific and engineering domains, packaged as 21 offline FTS5 SQLite bundles for tool-using agents.
+        <strong>216,938</strong> structured skills across 24 domain bundles, 114,565 of them source-grounded, packaged as offline FTS5 SQLite bundles for tool-using agents.
       </p>
     </div>
     <div class="card-tags">
-      <a class="venue" href="https://github.com/LabRAI/LangSkills">GitHub</a>
+      <a class="venue" href="https://github.com/LabRAI/SkillCenter">GitHub</a>
       <a class="venue preprint" href="https://arxiv.org/abs/2607.07676">arXiv:2607.07676</a>
     </div>
   </div>
@@ -223,7 +223,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   <li>
     <div class="pub-title">SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents</div>
     <div class="pub-authors"><strong>Sha, T.</strong>, Zhao, Y., Sun, L., Dong, Y.</div>
-    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2607.07676">arXiv:2607.07676</a> <a class="venue" href="https://github.com/LabRAI/LangSkills">Code (LangSkills)</a></div>
+    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2607.07676">arXiv:2607.07676</a> <a class="venue" href="https://github.com/LabRAI/SkillCenter">Code</a></div>
   </li>
   <li>
     <div class="pub-title">FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis</div>
