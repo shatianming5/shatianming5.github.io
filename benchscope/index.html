@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BenchScope: How Many Independent Signals Does Your Benchmark Provide?</title>
+    <meta
+      name="description"
+      content="BenchScope introduces Effective Dimensionality (ED), the participation ratio of a centered benchmark-score spectrum, to measure how many independent signals a benchmark carries. Across 22 benchmarks, 8 domains and more than 8,400 model evaluations, the six-score Open LLM Leaderboard behaves like roughly two measurement axes (ED = 1.7)."
+    >
+    <meta
+      name="keywords"
+      content="BenchScope, Effective Dimensionality, benchmark redundancy, LLM evaluation, AI evaluation, participation ratio, Open LLM Leaderboard, BBH, MMLU-Pro, measurement breadth, benchmark design, Tommy Sha, Tianming Sha, Stella Zhao"
+    >
+    <meta name="theme-color" content="#fbfbf9">
+    <link rel="canonical" href="https://shatianming5.github.io/benchscope/">
+    <link rel="icon" href="/favicon.ico">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Tianming Sha">
+    <meta property="og:title" content="BenchScope: How Many Independent Signals Does Your Benchmark Provide?">
+    <meta
+      property="og:description"
+      content="Effective Dimensionality (ED) across 22 benchmarks and 8,400+ model evaluations: the six-score Open LLM Leaderboard behaves like roughly two axes (ED = 1.7), BBH and MMLU-Pro are near-interchangeable (rho = 0.96), and breadth varies more than 20x."
+    >
+    <meta property="og:url" content="https://shatianming5.github.io/benchscope/">
+    <meta property="og:image" content="https://shatianming5.github.io/benchscope/assets/fig1_redundancy.png">
+    <meta property="og:image:width" content="2000">
+    <meta property="og:image:height" content="827">
+    <meta property="og:image:alt" content="Pairwise correlation matrix of the six Open LLM Leaderboard v2 scores, and a MATH versus MuSR scatter for a curated 188-model subset.">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@shatianmin20008">
+    <meta name="twitter:creator" content="@shatianmin20008">
+    <meta name="twitter:title" content="BenchScope: How Many Independent Signals Does Your Benchmark Provide?">
+    <meta
+      name="twitter:description"
+      content="Effective Dimensionality (ED) across 22 benchmarks and 8,400+ model evaluations: the six-score Open LLM Leaderboard behaves like roughly two axes (ED = 1.7), BBH and MMLU-Pro are near-interchangeable (rho = 0.96), and breadth varies more than 20x."
+    >
+    <meta name="twitter:image" content="https://shatianming5.github.io/benchscope/assets/fig1_redundancy.png">
+
+    <!-- Google Scholar / Highwire Press Metadata -->
+    <meta name="citation_title" content="BenchScope: How Many Independent Signals Does Your Benchmark Provide?">
+    <meta name="citation_author" content="Sha, Tommy">
+    <meta name="citation_author_institution" content="Stony Brook University">
+    <meta name="citation_author" content="Zhao, Stella">
+    <meta name="citation_author_institution" content="University of Minnesota Twin Cities">
+    <meta name="citation_publication_date" content="2026/03/31">
+    <meta name="citation_online_date" content="2026/03/31">
+    <meta name="citation_arxiv_id" content="2603.29357">
+    <meta name="citation_abstract_html_url" content="https://shatianming5.github.io/benchscope/">
+    <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2603.29357">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "name": "BenchScope: How Many Independent Signals Does Your Benchmark Provide?",
+        "headline": "BenchScope: How Many Independent Signals Does Your Benchmark Provide?",
+        "description": "BenchScope introduces Effective Dimensionality (ED), the participation ratio of a centered benchmark-score spectrum, to measure how many independent signals a benchmark carries. Across 22 benchmarks, 8 domains and more than 8,400 model evaluations, the six-score Open LLM Leaderboard behaves like roughly two measurement axes (ED = 1.7).",
+        "datePublished": "2026-03-31",
+        "url": "https://shatianming5.github.io/benchscope/",
+        "mainEntityOfPage": "https://shatianming5.github.io/benchscope/",
+        "sameAs": "https://arxiv.org/abs/2603.29357",
+        "isAccessibleForFree": true,
+        "image": "https://shatianming5.github.io/benchscope/assets/fig1_redundancy.png",
+        "author": [
+          {
+            "@type": "Person",
+            "name": "Tommy Sha",
+            "alternateName": "Tianming Sha",
+            "url": "https://shatianming5.github.io/",
+            "sameAs": [
+              "https://github.com/shatianming5",
+              "https://scholar.google.com/citations?user=FQNrxf0AAAAJ",
+              "https://huggingface.co/Tommysha",
+              "https://x.com/shatianmin20008"
+            ],
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Stony Brook University"
+            }
+          },
+          {
+            "@type": "Person",
+            "name": "Stella Zhao",
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "University of Minnesota Twin Cities"
+            }
+          }
+        ],
+        "keywords": [
+          "BenchScope",
+          "Effective Dimensionality",
+          "benchmark redundancy",
+          "LLM evaluation",
+          "participation ratio",
+          "Open LLM Leaderboard",
+          "measurement breadth"
+        ],
+        "encoding": {
+          "@type": "MediaObject",
+          "contentUrl": "https://arxiv.org/pdf/2603.29357",
+          "encodingFormat": "application/pdf",
+          "name": "BenchScope (PDF on arXiv)"
+        }
+      }
+    </script>
+
+    <style>
+      :root { --paper: #fbfbf9; --paper-deep: #f1f0ec; --ink: #141414; --ink-soft: #62625d; --line: #e3e2dc; --signal: #b53f2a; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      main { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+      a { color: var(--signal); }
+      .home { font-size: 0.9rem; color: var(--ink-soft); }
+      h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.2; margin: 1.2rem 0 0.8rem; letter-spacing: -0.01em; }
+      h2 { font-size: 1.35rem; margin: 2.6rem 0 0.8rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+      .venue { display: inline-block; font-size: 0.85rem; font-weight: 600; color: var(--signal); border: 1px solid var(--signal); border-radius: 999px; padding: 0.1rem 0.7rem; }
+      .authors { margin: 0.9rem 0 0.2rem; }
+      .note { color: var(--ink-soft); font-size: 0.92rem; margin: 0; }
+      .links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.4rem 0 0; }
+      .links a { text-decoration: none; color: var(--paper); background: var(--ink); border-radius: 6px; padding: 0.45rem 1rem; font-weight: 600; font-size: 0.95rem; }
+      .links a:hover, .links a:focus-visible { background: var(--signal); }
+      figure { margin: 1.6rem 0; }
+      figure img { width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+      figcaption { color: var(--ink-soft); font-size: 0.9rem; margin-top: 0.5rem; }
+      .formula { text-align: center; font-size: 1.15rem; margin: 1.2rem 0; }
+      pre { background: var(--paper-deep); border: 1px solid var(--line); border-radius: 6px; padding: 1rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; }
+      footer { color: var(--ink-soft); font-size: 0.85rem; margin-top: 3rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="home" href="/">&larr; Tianming (Tommy) Sha</a>
+
+      <h1>BenchScope: How Many Independent Signals Does Your Benchmark Provide?</h1>
+      <span class="venue">arXiv 2026</span>
+
+      <p class="authors">
+        <strong>Tommy Sha</strong><sup>*1</sup>, Stella Zhao<sup>*2</sup>
+      </p>
+      <p class="note"><sup>1</sup> Stony Brook University, <sup>2</sup> University of Minnesota Twin Cities</p>
+      <p class="note"><sup>*</sup> Equal contribution; authors listed in alphabetical order.</p>
+
+      <nav class="links" aria-label="Paper links">
+        <a href="https://arxiv.org/abs/2603.29357">arXiv:2603.29357</a>
+        <a href="https://arxiv.org/pdf/2603.29357">PDF</a>
+        <a href="#citation">BibTeX</a>
+      </nav>
+
+      <h2 id="abstract">Abstract</h2>
+      <p>
+        AI evaluation suites often report many scores without checking whether those scores carry independent
+        information. We introduce Effective Dimensionality (ED), the participation ratio of a centered benchmark-score
+        spectrum, as a fast, population-conditional upper-bound diagnostic of measurement breadth. Applied at
+        per-instance granularity to 22 benchmarks across 8 domains and more than 8,400 model evaluations, ED reveals
+        substantial redundancy: the six-score Open LLM Leaderboard behaves like roughly two effective measurement axes
+        (ED = 1.7), BBH and MMLU-Pro are near-interchangeable (&rho; = 0.96, stable across seven subpopulations), and
+        measurement breadth varies more than 20&times; across current benchmarks. We show that relative ED rankings are
+        stable under matched-dimension controls and that ED can flag redundant suite components, monitor
+        performance-conditional compression, and guide benchmark maintenance. Because binary spectra overestimate
+        absolute latent dimensionality, we interpret ED as a screening statistic rather than a literal factor count and
+        complement it with null, reliability, and saturation analyses. We provide a 22-benchmark reference atlas and a
+        four-step diagnostic workflow that benchmark maintainers can run with a score matrix and a few lines of code.
+      </p>
+
+      <h2 id="method">Effective Dimensionality</h2>
+      <p>
+        The score matrix is task-centered by subtracting each task's mean pass rate across models, and its SVD gives
+        singular values &sigma;<sub>1</sub> &ge; &sigma;<sub>2</sub> &ge; &hellip; &ge; 0. ED is the participation
+        ratio of the squared spectrum:
+      </p>
+      <p class="formula">ED = (&Sigma;<sub>i</sub> &sigma;<sub>i</sub><sup>2</sup>)<sup>2</sup> / &Sigma;<sub>i</sub> &sigma;<sub>i</sub><sup>4</sup></p>
+      <p>
+        When a single principal component captures all variance, ED = 1; when <em>K</em> components share variance
+        equally, ED = <em>K</em>.
+      </p>
+
+      <figure>
+        <img src="assets/fig1_redundancy.png" width="2000" height="827"
+          alt="(a) Correlation matrix of the six Open LLM Leaderboard v2 scores, with BBH and MMLU-Pro at 0.96. (b) Scatter of MATH against MuSR in a curated 188-model subset, negatively correlated.">
+        <figcaption>Figure 1: Redundancy structure in the Open LLM Leaderboard v2. (a) The pairwise correlation matrix (full 4,576-model population) shows that the six-score suite behaves like roughly two effective measurement axes (ED = 1.7): BBH and MMLU-Pro are near-duplicates (&rho; = 0.96) while other pairs are only weakly correlated (e.g., IFEval&ndash;MuSR: &rho; = 0.32). (b) A subset-specific pattern (n = 188 only): within a curated subset, MATH and MuSR are negatively correlated (&rho; = &minus;0.64); in the full population, the correlation is positive (&rho; = 0.50; see Figure 5 in the paper).</figcaption>
+      </figure>
+
+      <h2 id="results">Results</h2>
+      <p>From the paper:</p>
+      <ul>
+        <li>The six-score Open LLM Leaderboard v2 behaves like roughly two effective measurement axes: ED = 1.7 out of a maximum of 6 (ranging from 1.49 to 2.20 across seven model subpopulations).</li>
+        <li>BBH and MMLU-Pro are nearly the same signal (&rho; = 0.96, stable across all seven subpopulations tested, &rho; &isin; [0.88, 0.97]). Under random benchmark weightings, the champion changes 38% of the time; the uniform-weight leader places 441st out of 4,576 on MATH.</li>
+        <li>Across 22 benchmarks, measurement breadth varies more than 20&times;, from BigCodeBench (ED = 29) to GAIA and EvalPlus (ED = 1.2).</li>
+        <li>Within a curated 188-model subset, MATH and MuSR are negatively correlated (&rho; = &minus;0.64), yet across all 4,576 models the correlation is positive (&rho; &asymp; +0.5), a Simpson's paradox driven by model size as a confounder.</li>
+        <li>Structural heterogeneity, not topic diversity, drives measurement breadth; the paper distills this into a four-step diagnostic workflow for benchmark maintainers.</li>
+      </ul>
+
+      <figure>
+        <img src="assets/fig4_ed_landscape.png" width="2000" height="760"
+          alt="Bar chart of Effective Dimensionality for 22 benchmarks sorted from BigCodeBench (ED 29) down to GAIA and EvalPlus (ED 1.2).">
+        <figcaption>Figure 4: ED across 22 benchmarks, sorted by descending ED. BigCodeBench (ED = 29) spans more than 20&times; the raw dimensionality of GAIA and EvalPlus (ED = 1.2). The variation is not explained by benchmark size alone; task-set design and matrix shape both contribute (Section 5.2 of the paper).</figcaption>
+      </figure>
+
+      <h2 id="citation">Citation</h2>
+      <pre><code>@misc{sha2026benchscope,
+  title         = {{BenchScope}: How Many Independent Signals Does Your Benchmark Provide?},
+  author        = {Sha, Tommy and Zhao, Stella},
+  year          = {2026},
+  eprint        = {2603.29357},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2603.29357}
+}</code></pre>
+
+      <footer>Figures, numbers and text on this page are taken from the paper (arXiv:2603.29357v1).</footer>
+    </main>
+  </body>
+</html>

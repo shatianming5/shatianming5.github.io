@@ -218,7 +218,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   <li>
     <div class="pub-title">BenchScope: How Many Independent Signals Does Your Benchmark Provide?</div>
     <div class="pub-authors"><strong>Sha, T.</strong><sup>*</sup>, Zhao, S.<sup>*</sup></div>
-    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2603.29357">arXiv:2603.29357</a></div>
+    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2603.29357">arXiv:2603.29357</a> <a class="venue oral" href="https://shatianming5.github.io/benchscope/">Project Page</a></div>
   </li>
   <li>
     <div class="pub-title">SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents</div>
@@ -228,7 +228,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   <li>
     <div class="pub-title">FAST-CAD: Fairness-Aware Self-Supervised Framework for Automated Non-Contact Stroke Diagnosis</div>
     <div class="pub-authors"><strong>Sha, T.</strong>, Cheng, Z., Zhai, H., Ding, X., Chen, Z., Wang, K.</div>
-    <div class="pub-tags"><span class="venue oral">AAAI 2026 Oral</span></div>
+    <div class="pub-tags"><span class="venue oral">AAAI 2026 Oral</span> <a class="venue oral" href="https://shatianming5.github.io/fast-cad/">Project Page</a></div>
   </li>
   <li>
     <div class="pub-title">ATOM: A Framework of Detecting Query-Based Model Extraction Attacks for Graph Neural Networks</div>
