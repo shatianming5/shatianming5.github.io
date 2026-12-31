@@ -6,7 +6,7 @@
     <title>FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis</title>
     <meta
       name="description"
-      content="FAST-CAD combines domain-adversarial training (DAT) with group distributionally robust optimization (Group-DRO) for fair and accurate non-contact stroke diagnosis across 12 demographic subgroups defined by age, gender, and posture. It reaches 92.5% AUC, and its worst subgroup reaches 90.8% AUC."
+      content="FAST-CAD combines domain-adversarial training (DAT) with group distributionally robust optimization (Group-DRO) for fair and accurate non-contact stroke diagnosis across 12 demographic subgroups defined by age, gender, and posture. On 2,430 simulated subjects it reaches 92.5% AUC, and its worst subgroup reaches 90.8% AUC."
     >
     <meta
       name="keywords"
@@ -22,11 +22,11 @@
     <meta property="og:title" content="FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis">
     <meta
       property="og:description"
-      content="Domain-adversarial training plus Group-DRO for fair non-contact stroke diagnosis across 12 demographic subgroups: 92.5% AUC, worst subgroup 90.8% AUC. AAAI 2026 (Oral)."
+      content="Domain-adversarial training plus Group-DRO for fair non-contact stroke diagnosis across 12 demographic subgroups: 92.5% AUC on 2,430 simulated subjects, worst subgroup 90.8% AUC."
     >
     <meta property="og:url" content="https://shatianming5.github.io/Fast-CAD/">
-    <meta property="og:image" content="https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture.png">
-    <meta property="og:image:width" content="2000">
+    <meta property="og:image" content="https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture_cropped.png">
+    <meta property="og:image:width" content="1762">
     <meta property="og:image:height" content="762">
     <meta property="og:image:alt" content="The FAST-CAD architecture: contrastive pre-training of video and audio encoders, a repeater, and a fusion stage with a demographic discriminator and a classifier.">
 
@@ -37,9 +37,9 @@
     <meta name="twitter:title" content="FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis">
     <meta
       name="twitter:description"
-      content="Domain-adversarial training plus Group-DRO for fair non-contact stroke diagnosis across 12 demographic subgroups: 92.5% AUC, worst subgroup 90.8% AUC. AAAI 2026 (Oral)."
+      content="Domain-adversarial training plus Group-DRO for fair non-contact stroke diagnosis across 12 demographic subgroups: 92.5% AUC on 2,430 simulated subjects, worst subgroup 90.8% AUC."
     >
-    <meta name="twitter:image" content="https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture.png">
+    <meta name="twitter:image" content="https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture_cropped.png">
 
     <!-- Google Scholar / Highwire Press Metadata -->
     <meta name="citation_title" content="FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis">
@@ -55,7 +55,7 @@
     <meta name="citation_author" content="Gao, Yuan">
     <meta name="citation_author" content="Li, Anhao">
     <meta name="citation_publication_date" content="2025/11/12">
-    <meta name="citation_online_date" content="2025/11/12">
+    <meta name="citation_online_date" content="2026/04/05">
     <meta name="citation_arxiv_id" content="2511.08887">
     <meta name="citation_abstract_html_url" content="https://shatianming5.github.io/Fast-CAD/">
     <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2511.08887">
@@ -67,13 +67,13 @@
         "@type": "ScholarlyArticle",
         "name": "FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis",
         "headline": "FAST-CAD: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis",
-        "description": "FAST-CAD combines domain-adversarial training (DAT) with group distributionally robust optimization (Group-DRO) for fair and accurate non-contact stroke diagnosis across 12 demographic subgroups defined by age, gender, and posture. It reaches 92.5% AUC, and its worst subgroup reaches 90.8% AUC.",
+        "description": "FAST-CAD combines domain-adversarial training (DAT) with group distributionally robust optimization (Group-DRO) for fair and accurate non-contact stroke diagnosis across 12 demographic subgroups defined by age, gender, and posture. On 2,430 simulated subjects it reaches 92.5% AUC, and its worst subgroup reaches 90.8% AUC.",
         "datePublished": "2025-11-12",
         "url": "https://shatianming5.github.io/Fast-CAD/",
         "mainEntityOfPage": "https://shatianming5.github.io/Fast-CAD/",
         "sameAs": "https://arxiv.org/abs/2511.08887",
         "isAccessibleForFree": true,
-        "image": "https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture.png",
+        "image": "https://shatianming5.github.io/Fast-CAD/assets/fig3_architecture_cropped.png",
         "author": [
           {
             "@type": "Person",
@@ -172,16 +172,20 @@
       <p>
         Stroke is an acute cerebrovascular disease, and timely diagnosis significantly improves patient survival.
         However, existing automated diagnosis methods suffer from fairness issues across demographic groups,
-        potentially exacerbating healthcare disparities. In this work we propose FAST-CAD, a theoretically grounded
-        framework that combines domain-adversarial training (DAT) with group distributionally robust optimization
-        (Group-DRO) for fair and accurate non-contact stroke diagnosis. Our approach is built on domain adaptation and
-        minimax fairness theory and provides convergence guarantees and fairness bounds. We curate a multimodal dataset
-        covering 12 demographic subgroups defined by age, gender, and posture. FAST-CAD employs self-supervised encoders
-        with adversarial domain discrimination to learn demographic-invariant representations, while Group-DRO
-        optimizes worst-group risk to ensure robust performance across all subgroups. Extensive experiments show that
-        our method achieves superior diagnostic performance while maintaining fairness across demographic groups, and
-        our theoretical analysis supports the effectiveness of the unified DAT + Group-DRO framework. This work provides
-        both practical advances and theoretical insights for fair medical AI systems.
+        potentially exacerbating healthcare disparities. In this work, we address this critical challenge by proposing
+        FAST-CAD, a theoretically grounded framework that integrates Domain-Adversarial Training (DAT) with Group
+        Distributionally Robust Optimization (Group-DRO) for fair and accurate non-contact stroke diagnosis. Our
+        approach is built upon rigorous theoretical foundations from domain adaptation theory and minimax fairness,
+        providing convergence guarantees and fairness bounds. We establish a comprehensive multimodal dataset generated
+        via Unreal Engine 5 (UE5) photorealistic simulation, encompassing 2,430 subjects across 12 demographic subgroups
+        defined by age, gender, and posture combinations. Blinded clinical evaluation by board-certified neurologists
+        confirms that only 4.7% of synthetic samples were identified as non-real. FAST-CAD employs self-supervised
+        encoders with adversarial domain discrimination to learn demographic-invariant representations, while Group-DRO
+        ensures robust performance across all subgroups by optimizing worst-group risk. Extensive experiments
+        demonstrate that our method achieves superior diagnostic performance (92.5% AUC) while maintaining fairness
+        across all demographic groups, with theoretical validation confirming the effectiveness of our unified
+        DAT+Group-DRO framework. Our work provides both practical advances and theoretical insights for fair medical AI
+        systems.
       </p>
 
       <figure>
@@ -192,18 +196,17 @@
 
       <h2 id="method">Method</h2>
       <figure>
-        <img src="assets/fig3_architecture.png" width="2000" height="762"
+        <img src="assets/fig3_architecture_cropped.png" width="1762" height="762"
           alt="FAST-CAD architecture in three parts: (a) contrastive pre-training of a SeCo video encoder and a HuBERT audio encoder, (b) a repeater with video and audio projections and positional embeddings, (c) fusion with self-attention and cross-attention, followed by a discriminator trained with an adversarial loss and a classifier trained with a classification loss.">
-        <figcaption>Figure 3: FAST-CAD architecture implementing the unified DAT+Group-DRO objective. Frozen components (snowflake) leverage pretrained knowledge, while trainable components (spark) learn task-specific and fairness-aware representations. The gradient flow shows how adversarial training (red paths) enforces demographic invariance throughout the network.</figcaption>
+        <figcaption>Figure 3: FAST-CAD architecture implementing the unified DAT+Group-DRO objective. Frozen components (snowflake) leverage pretrained knowledge, while trainable components (spark) learn task-specific and fairness-aware representations. The gradient flow shows how adversarial training (red paths) enforces demographic invariance throughout the network. (Cropped here: the example input images on the left of the original are left out.)</figcaption>
       </figure>
 
       <h2 id="results">Results</h2>
-      <p>From the paper:</p>
+      <p>From the paper, on its dataset of 2,430 simulated subjects:</p>
       <ul>
         <li>FAST-CAD reaches AUC 92.5%, accuracy 88.6% and F1 91.9% on average. The most challenging subgroup (Age &gt; 60, Female, Sleeping) reaches AUC 90.8%, only 1.7% below the overall mean.</li>
         <li>Against two fairness baselines, FAST-CAD has the highest worst-subgroup AUC (90.8%, against 83.0% and 76.4%), the smallest gap between best and worst subgroups (&Delta;<sub>max&minus;min</sub> 3.1%, against 5.6% and 8.3%) and the lowest Gini coefficient (0.010).</li>
-        <li>On an external cohort of 860 participants collected under different conditions (consumer cameras, home settings, telemedicine protocol, rural demographics), FAST-CAD reaches 85.1% AUC, a drop of 7.4%, against drops of 12.7% for MViT and 14.3% for M3Stroke.</li>
-        <li>In a blinded clinical evaluation by board-certified neurologists, only 4.7% of the synthetic samples (generated with Unreal Engine 5 simulation, 2,430 subjects) were identified as non-real.</li>
+        <li>In a blinded clinical evaluation by three board-certified neurologists, only 4.7% of the synthetic samples (generated with Unreal Engine 5) were identified as non-real.</li>
       </ul>
 
       <div class="scroll">
@@ -227,14 +230,13 @@
       </div>
 
       <h2 id="citation">Citation</h2>
-      <pre><code>@misc{sha2025fastcad,
+      <pre><code>@misc{sha2026fastcad,
   title         = {{FAST-CAD}: A Fairness-Aware Framework for Non-Contact Stroke Diagnosis},
   author        = {Sha, Tommy and Cheng, Zhan and Zhai, Haotian and Ding, Xuwei and Li, Junnan and Tang, Haixiang and Sun, Zaoting and Tang, Yanchuan and Yi, Yongzhe (Kindred) and Gao, Yuan and Li, Anhao},
-  year          = {2025},
+  year          = {2026},
   eprint        = {2511.08887},
   archivePrefix = {arXiv},
   primaryClass  = {cs.LG},
-  note          = {AAAI 2026 (Oral)},
   url           = {https://arxiv.org/abs/2511.08887}
 }</code></pre>
 
