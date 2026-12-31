@@ -190,7 +190,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
 <div class="pub-filter-bar">
   <div class="pub-filter-group" role="tablist" aria-label="Filter publications">
     <button type="button" id="pubBtnSel" class="pub-filter-btn is-active" onclick="setPubFilter('selected')">Selected (8)</button>
-    <button type="button" id="pubBtnAll" class="pub-filter-btn" onclick="setPubFilter('all')">Full List (11)</button>
+    <button type="button" id="pubBtnAll" class="pub-filter-btn" onclick="setPubFilter('all')">Full List (17)</button>
   </div>
 </div>
 
@@ -198,7 +198,7 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   <li>
     <div class="pub-title">Octopus: One Brain, Many Branches—Learning Multi-Agent Collaboration through Shared KV Memory</div>
     <div class="pub-authors"><strong>Sha, T.</strong>, Li, J., Zhao, S.</div>
-    <div class="pub-tags"><span class="venue preprint">Tech Report 2026</span> <a class="venue oral" href="https://shatianming5.github.io/octopus/">Project Page</a> <a class="venue" href="octopus/assets/Octopus.pdf">PDF</a> <a class="venue" href="https://github.com/shatianming5/octopus">Code</a> <a class="venue" href="https://huggingface.co/datasets/Tommysha/octopus-train">&#129303; Data</a></div>
+    <div class="pub-tags"><span class="venue preprint">Tech Report 2026</span> <a class="venue preprint" href="https://arxiv.org/abs/2611.06956">arXiv:2611.06956</a> <a class="venue oral" href="https://shatianming5.github.io/octopus/">Project Page</a> <a class="venue" href="octopus/assets/Octopus.pdf">PDF</a> <a class="venue" href="https://github.com/shatianming5/octopus">Code</a> <a class="venue" href="https://huggingface.co/datasets/Tommysha/octopus-train">&#129303; Data</a></div>
   </li>
   <li>
     <div class="pub-title">AI4AI at Scale: A Full-Pipeline System for Enhancing LLM Agentic Capabilities</div>
@@ -208,12 +208,12 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   <li>
     <div class="pub-title">ThinkPrior: Zero-Rollout Difficulty Priors for Cold-Start Prompt Selection in RLVR</div>
     <div class="pub-authors"><strong>Sha, T.</strong>, Zhai, S., Zhao, S.</div>
-    <div class="pub-tags"><span class="venue preprint">arXiv 2026</span> <a class="venue oral" href="https://shatianming5.github.io/thinkprior/">Project Page</a> <a class="venue" href="https://shatianming5.github.io/thinkprior/assets/thinkprior.pdf">PDF</a></div>
+    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2609.09075">arXiv:2609.09075</a> <a class="venue oral" href="https://shatianming5.github.io/thinkprior/">Project Page</a> <a class="venue" href="https://shatianming5.github.io/thinkprior/assets/thinkprior.pdf">PDF</a></div>
   </li>
   <li>
     <div class="pub-title">Agent² RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training?</div>
     <div class="pub-authors">Chen, W.<sup>*</sup>, Yang, X.<sup>*</sup>, Yang, X.<sup>*</sup>, <strong>Sha, T.</strong><sup>*</sup>, Li, Q., Wang, Z., Xian, B., Kong, F., Liu, W., et al.</div>
-    <div class="pub-tags"><span class="venue neurips">NeurIPS 2026 Evaluations</span> <a class="venue preprint" href="https://arxiv.org/abs/2604.10547">arXiv:2604.10547</a></div>
+    <div class="pub-tags"><span class="venue neurips">NeurIPS 2026 Evaluations</span> <a class="venue preprint" href="https://arxiv.org/abs/2604.10547">arXiv:2604.10547</a> <a class="venue oral" href="https://wanyichen06.github.io/agent2-rlbench/">Project Page</a></div>
   </li>
   <li>
     <div class="pub-title">BenchScope: How Many Independent Signals Does Your Benchmark Provide?</div>
@@ -232,23 +232,53 @@ I am an undergraduate in Applied Mathematics &amp; Statistics at <strong>Stony B
   </li>
   <li>
     <div class="pub-title">ATOM: A Framework of Detecting Query-Based Model Extraction Attacks for Graph Neural Networks</div>
-    <div class="pub-authors">Cheng, Z.<sup>*</sup>, Shen, B.<sup>*</sup>, <strong>Sha, T.</strong><sup>*</sup>, Gao, Y., Dong, Y.</div>
-    <div class="pub-tags"><span class="venue">KDD 2025</span></div>
+    <div class="pub-authors">Cheng, Z.<sup>*</sup>, Shen, B.<sup>*</sup>, <strong>Sha, T.</strong><sup>*</sup>, Gao, Y., Li, S., Dong, Y.</div>
+    <div class="pub-tags"><span class="venue">KDD 2025</span> <a class="venue preprint" href="https://arxiv.org/abs/2503.16693">arXiv:2503.16693</a> <a class="venue" href="https://doi.org/10.1145/3711896.3736848">DOI</a></div>
+  </li>
+  <li class="pub-extra is-hidden">
+    <div class="pub-title">From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo</div>
+    <div class="pub-authors">Yang, H., Kogilathota, S. A., Li, X., Park, S., <strong>Sha, T.</strong>, Zhou, J.</div>
+    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2612.22933">arXiv:2612.22933</a> <a class="venue oral" href="https://zevoai.dev">Project Page</a> <a class="venue" href="https://github.com/Zesearch/Zevo">Code</a></div>
+  </li>
+  <li class="pub-extra is-hidden">
+    <div class="pub-title">Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments</div>
+    <div class="pub-authors">Gao, Y., Li, J., Yi, Y. K., <strong>Sha, T.</strong>, Tang, Y., Li, A., Liu, Z., Sun, Z., Yang, Z., Cheng, Z.</div>
+    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2612.06559">arXiv:2612.06559</a></div>
+  </li>
+  <li class="pub-extra is-hidden">
+    <div class="pub-title">AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs</div>
+    <div class="pub-authors">Zhai, H., <strong>Sha, T.</strong>, Li, J.</div>
+    <div class="pub-tags"><span class="venue">IROS 2026</span> <a class="venue preprint" href="https://arxiv.org/abs/2610.38744">arXiv:2610.38744</a> <a class="venue oral" href="https://zhaihaotian.github.io/atomtree-website/">Project Page</a></div>
+  </li>
+  <li class="pub-extra is-hidden">
+    <div class="pub-title">Make Sparse Rewards Count: Density-Aware Reward Aggregation for Multi-Reward RL</div>
+    <div class="pub-authors">Zheng, T.<sup>*</sup>, Zhai, S.<sup>*</sup>, Cheng, Z.<sup>*</sup>, <strong>Sha, T.</strong>, Huang, Y., Zhou, S., Qi, S., Liang, J., Ding, X., Xu, P.</div>
+    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2610.00574">arXiv:2610.00574</a> <a class="venue oral" href="https://zhaihaotian.github.io/DARA/">Project Page</a> <a class="venue" href="https://github.com/zhaihaotian/DARA">Code</a></div>
+  </li>
+  <li class="pub-extra is-hidden">
+    <div class="pub-title">GoAnt: Quality-Diversity Multi-Agent Search for Alpha Factor Discovery in Market Microstructure Data</div>
+    <div class="pub-authors">Zhao, S., <strong>Sha, T.</strong></div>
+    <div class="pub-tags"><a class="venue preprint" href="https://arxiv.org/abs/2609.08719">arXiv:2609.08719</a></div>
+  </li>
+  <li class="pub-extra is-hidden">
+    <div class="pub-title">Parameter-Efficient Fine-Tuning for SAR Object Detection with DINOv3</div>
+    <div class="pub-authors">Liao, J., <strong>Sha, T.</strong>, Xie, Y., Su, T., Pan, J., Wang, Q.</div>
+    <div class="pub-tags"><span class="venue workshop">IGARSS 2026</span> <a class="venue" href="https://doi.org/10.1109/igarss60577.2026.11730882">IEEE Xplore</a></div>
   </li>
   <li class="pub-extra is-hidden">
     <div class="pub-title">Mitigating Cache Noise in Test-Time Adaptation for Large Vision-Language Models</div>
     <div class="pub-authors">Zhai, H., Chen, X., Zhang, C., <strong>Sha, T.</strong>, Li, R.</div>
-    <div class="pub-tags"><span class="venue oral">ICME 2025 Oral</span> <span class="venue workshop">ICLR 2025 Workshop</span></div>
+    <div class="pub-tags"><span class="venue oral">ICME 2025 Oral</span> <span class="venue workshop">ICLR 2025 Workshop</span> <a class="venue preprint" href="https://arxiv.org/abs/2503.18334">arXiv:2503.18334</a></div>
   </li>
   <li class="pub-extra is-hidden">
     <div class="pub-title">TsKAN: A Transparent Architecture for Improving the Interpretability of Multivariate Time Series Forecasting</div>
     <div class="pub-authors">Chen, Z.<sup>*</sup>, <strong>Sha, T.</strong><sup>*</sup>, Tang, Z., Wang, K.</div>
-    <div class="pub-tags"><span class="venue workshop">ICLR 2025 Workshop</span></div>
+    <div class="pub-tags"><span class="venue workshop">ICLR 2025 Workshop</span> <a class="venue" href="https://openreview.net/forum?id=jzeAeh77yR">OpenReview</a></div>
   </li>
   <li class="pub-extra is-hidden">
     <div class="pub-title">Orthogonal Filtering Alignment Network for Ship Detection in SAR Images Under Frequency Shift Interference</div>
     <div class="pub-authors">Liao, J.<sup>*</sup>, <strong>Sha, T.</strong><sup>*</sup>, Wang, Q., Zhong, Z., Lin, H.</div>
-    <div class="pub-tags"><span class="venue workshop">IGARSS 2025</span></div>
+    <div class="pub-tags"><span class="venue workshop">IGARSS 2025</span> <a class="venue" href="https://doi.org/10.1109/igarss55030.2025.11243162">IEEE Xplore</a></div>
   </li>
 </ul>
 
