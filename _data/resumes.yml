@@ -1,0 +1,8 @@
+- lang: en
+  title: "English resume (PDF)"
+  url: "/files/Tianming_Sha_Resume.pdf"
+  icon: fa-file-pdf
+- lang: zh
+  title: "中文简历 (PDF)"
+  url: "/files/Tianming_Sha_Resume_ZH.pdf"
+  icon: fa-language

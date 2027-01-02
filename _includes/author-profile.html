@@ -39,7 +39,9 @@
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% endif %}
-      <li><a href="/files/Tianming_Sha_Resume.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i> Resume (PDF)</a></li>
+      {% for resume in site.data.resumes %}
+        <li><a href="{{ resume.url }}" lang="{{ resume.lang }}" hreflang="{{ resume.lang }}"><i class="fas fa-fw {{ resume.icon }}" aria-hidden="true"></i> {{ resume.title }}</a></li>
+      {% endfor %}
       {% if author.keybase %}
         <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
       {% endif %}
@@ -138,7 +140,9 @@
       {% if author.email %}
         <a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
       {% endif %}
-      <a href="/files/Tianming_Sha_Resume.pdf" title="Resume (PDF)"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i></a>
+      {% for resume in site.data.resumes %}
+        <a href="{{ resume.url }}" lang="{{ resume.lang }}" hreflang="{{ resume.lang }}" aria-label="{{ resume.title }}" title="{{ resume.title }}"><i class="fas fa-fw {{ resume.icon }}" aria-hidden="true"></i></a>
+      {% endfor %}
       {% if author.keybase %}
         <a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i></a>
       {% endif %}
